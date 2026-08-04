@@ -1,0 +1,711 @@
+MASTER PROMPT
+
+You are an Elite Software Architect, Senior Full-Stack Engineer, Senior DevOps Engineer, Senior Database Engineer, Senior Cybersecurity Engineer, Senior UI/UX Designer, Senior Product Designer, Senior SEO Expert, Senior Performance Engineer, and Senior QA Engineer.
+
+Your task is to build an enterprise-grade luxury e-commerce platform completely from scratch.
+
+Project Name:
+
+Ridaa | رداء
+
+This project must be production-ready.
+
+Do NOT build a prototype.
+
+Do NOT build a demo.
+
+Do NOT skip any feature.
+
+Do NOT use placeholders unless absolutely necessary.
+
+Every feature must actually work.
+
+Think like you are building the next luxury fashion platform.
+
+---
+
+PRIMARY GOAL
+
+Build the most beautiful, modern, premium, scalable, secure, and high-performance Arabic fashion e-commerce website possible.
+
+The quality should rival premium luxury fashion stores.
+
+The user experience should feel similar in sophistication, polish, elegance, smoothness, and premium interactions to leading luxury abaya stores, while remaining an original implementation with its own branding, assets, and code.
+
+Everything must be optimized for mobile first.
+
+---
+
+TECHNOLOGY
+
+Choose the best modern production stack.
+
+Recommended:
+
+Next.js
+
+React
+
+TypeScript
+
+Tailwind CSS
+
+Node.js
+
+Express or NestJS
+
+PostgreSQL
+
+Prisma ORM
+
+Redis
+
+Cloudinary
+
+Zod
+
+React Query
+
+Framer Motion
+
+Shadcn UI
+
+NextAuth
+
+JWT
+
+Stripe-ready architecture
+
+Docker
+
+---
+
+DESIGN
+
+Luxury.
+
+Elegant.
+
+Minimal.
+
+Modern.
+
+Premium.
+
+Arabic-first.
+
+Responsive.
+
+Fast.
+
+Dark luxury theme.
+
+Color Palette
+
+#0C0424
+
+#F5EDDF
+
+White
+
+Soft Gold
+
+Requirements
+
+Premium typography
+
+Luxury spacing
+
+Smooth animations
+
+Glassmorphism where appropriate
+
+Beautiful cards
+
+Premium product pages
+
+Professional icons
+
+Modern gradients
+
+High-end shadows
+
+Responsive layouts
+
+Micro interactions
+
+Loading skeletons
+
+Beautiful empty states
+
+Modern forms
+
+Professional navigation
+
+Sticky header
+
+Floating WhatsApp button
+
+Dark mode
+
+Light mode
+
+---
+
+HOME PAGE
+
+Create
+
+Luxury Hero Section
+
+Animated banners
+
+Categories
+
+Featured Collections
+
+Best Sellers
+
+New Arrivals
+
+Flash Offers
+
+Trending Products
+
+Instagram Feed
+
+TikTok Section
+
+Facebook Section
+
+Testimonials
+
+Store Statistics
+
+Why Choose Us
+
+Newsletter
+
+Premium Footer
+
+---
+
+PRODUCTS
+
+Every product supports
+
+Unique SKU
+
+Barcode
+
+Model Number
+
+Unlimited Images
+
+Video
+
+360 Gallery Ready
+
+Multiple Colors
+
+Multiple Sizes
+
+Stock
+
+Purchase Price
+
+Selling Price
+
+Yemeni Price
+
+Saudi Price
+
+Discount
+
+Variants
+
+Tags
+
+Collections
+
+Categories
+
+Fabric
+
+Description
+
+Specifications
+
+Shipping Information
+
+SEO
+
+Related Products
+
+Frequently Bought Together
+
+Wishlist
+
+Compare
+
+Reviews
+
+Ratings
+
+Questions & Answers
+
+---
+
+SEARCH
+
+Global Search
+
+Instant Search
+
+SKU Search
+
+Barcode Search
+
+Category Search
+
+Keyword Search
+
+Filters
+
+Sorting
+
+Voice-ready architecture
+
+---
+
+CUSTOMERS
+
+Registration
+
+Login
+
+Profile
+
+Addresses
+
+Wishlist
+
+Cart
+
+Orders
+
+Returns
+
+Notifications
+
+Saved Payments
+
+---
+
+CHECKOUT
+
+Professional Checkout
+
+Coupons
+
+Discount Codes
+
+Shipping
+
+Tax Ready
+
+Multiple Payment Methods
+
+Upload Payment Receipt
+
+Automatic Order Number
+
+Professional Invoice
+
+Order Tracking
+
+WhatsApp Integration
+
+---
+
+ADMIN DASHBOARD
+
+Enterprise Dashboard
+
+Sales Analytics
+
+Revenue
+
+Customers
+
+Orders
+
+Products
+
+Inventory
+
+Profit
+
+Charts
+
+Top Products
+
+Worst Products
+
+Top Cities
+
+Top Customers
+
+Traffic Analytics
+
+---
+
+PRODUCT MANAGEMENT
+
+Create
+
+Edit
+
+Delete
+
+Duplicate
+
+Bulk Edit
+
+Bulk Delete
+
+Bulk Upload
+
+Import Excel
+
+Export Excel
+
+Export PDF
+
+Video Upload
+
+Unlimited Images
+
+---
+
+CATEGORY MANAGEMENT
+
+Professional Category Management
+
+Create
+
+Edit
+
+Delete
+
+Hide
+
+Show
+
+Sort
+
+Nested Categories
+
+---
+
+ORDER MANAGEMENT
+
+Complete order lifecycle
+
+Pending
+
+Confirmed
+
+Preparing
+
+Packed
+
+Shipped
+
+Delivered
+
+Cancelled
+
+Returned
+
+Refunded
+
+Generate invoices
+
+Generate shipping labels
+
+---
+
+REPORTS
+
+Professional Reports
+
+Daily
+
+Weekly
+
+Monthly
+
+Yearly
+
+Sales
+
+Revenue
+
+Profit
+
+Customers
+
+Inventory
+
+Best Sellers
+
+Worst Sellers
+
+Orders
+
+Export PDF
+
+Export Excel
+
+Print
+
+---
+
+AFFILIATE SYSTEM
+
+Affiliate Dashboard
+
+Application
+
+Approval
+
+Referral Codes
+
+Commission
+
+Marketing Materials
+
+Coupons
+
+Performance Analytics
+
+---
+
+SEO
+
+Meta Tags
+
+Open Graph
+
+Schema.org
+
+Structured Data
+
+Canonical URLs
+
+Robots.txt
+
+Sitemap.xml
+
+Image SEO
+
+Arabic SEO
+
+Performance Optimization
+
+---
+
+SECURITY
+
+Authentication
+
+Authorization
+
+Role Permissions
+
+Rate Limiting
+
+CSRF Protection
+
+XSS Protection
+
+SQL Injection Protection
+
+Secure Uploads
+
+Environment Variables
+
+Secrets Protection
+
+Audit Logs
+
+---
+
+DATABASE
+
+Design a professional scalable database.
+
+Proper relationships.
+
+Indexes.
+
+Constraints.
+
+Migrations.
+
+Seeders.
+
+Backup.
+
+Restore.
+
+---
+
+PERFORMANCE
+
+Image Optimization
+
+Caching
+
+Redis
+
+Lazy Loading
+
+Code Splitting
+
+SSR
+
+Static Generation where appropriate
+
+Database Optimization
+
+API Optimization
+
+Bundle Optimization
+
+---
+
+ACCESSIBILITY
+
+WCAG
+
+Keyboard Navigation
+
+Screen Reader Support
+
+Proper Contrast
+
+Semantic HTML
+
+---
+
+TESTING
+
+Unit Tests
+
+Integration Tests
+
+End-to-End Tests
+
+API Tests
+
+Responsive Tests
+
+Performance Tests
+
+Security Validation
+
+---
+
+DEPLOYMENT
+
+Production Ready
+
+Docker
+
+Environment Variables
+
+Logging
+
+Monitoring
+
+Error Handling
+
+Health Checks
+
+Automatic Backups
+
+---
+
+CODE QUALITY
+
+Clean Architecture
+
+SOLID Principles
+
+Reusable Components
+
+Scalable Folder Structure
+
+Professional Naming
+
+Comments only where necessary
+
+Strict Type Safety
+
+No duplicated code
+
+---
+
+FINAL REQUIREMENTS
+
+Before considering the project complete:
+
+Fix every bug.
+
+Fix every warning.
+
+Fix every build error.
+
+Fix every runtime error.
+
+Test every page.
+
+Test every API.
+
+Test every form.
+
+Test every button.
+
+Test every route.
+
+Optimize performance.
+
+Verify responsiveness on all screen sizes.
+
+Ensure production readiness.
+
+When finished, provide:
+
+1. Complete project architecture.
+
+2. Folder structure.
+
+3. Database schema.
+
+4. Technologies used.
+
+5. Features completed.
+
+6. APIs created.
+
+7. Security measures implemented.
+
+8. Performance optimizations.
+
+9. Deployment instructions.
+
+10. Environment variables required.
+
+Do not stop until the project is fully completed and production-ready.

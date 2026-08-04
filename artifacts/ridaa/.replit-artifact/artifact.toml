@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Ridaa | رداء"
+description = "A luxury Arabic fashion e-commerce platform for premium abayas and modest fashion. Dark elegant theme with deep navy/cream/gold palette. Features a beautiful storefront (home, product listing, product detail, cart, checkout, customer accounts) and a full admin dashboard for managing products, categories, orders, and analytics."
+version = "1.0.0"
+id = "artifacts/ridaa"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22286
+
+[services.development]
+run = "pnpm --filter @workspace/ridaa run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ridaa", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/ridaa/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22286"
+BASE_PATH = "/"
